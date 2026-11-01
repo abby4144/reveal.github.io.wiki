@@ -1,0 +1,1 @@
+Take your Discord server to the next level. Enjoy powerful security, seamless verification, fun commands, and everything you need to keep your community safe and entertained.
